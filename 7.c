@@ -3,6 +3,7 @@ int main()
     int value;
     char ch;
     double ans;
+    
     printf("Please enter you choice==");
     scanf("%c",&ch);
     printf("Please enter any value:-");
